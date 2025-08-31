@@ -1,0 +1,13 @@
+C:\Users\adelm\OneDrive\Desktop\dedel's\Labtask.1\Labtask.1\obj\Debug\Labtask.1.vbproj.AssemblyReference.cache
+C:\Users\adelm\OneDrive\Desktop\dedel's\Labtask.1\Labtask.1\obj\Debug\Labtask._1.frmCampusCafe.resources
+C:\Users\adelm\OneDrive\Desktop\dedel's\Labtask.1\Labtask.1\obj\Debug\Labtask._1.Resources.resources
+C:\Users\adelm\OneDrive\Desktop\dedel's\Labtask.1\Labtask.1\obj\Debug\Labtask.1.vbproj.GenerateResource.cache
+C:\Users\adelm\OneDrive\Desktop\dedel's\Labtask.1\Labtask.1\obj\Debug\Labtask.1.vbproj.CoreCompileInputs.cache
+C:\Users\adelm\OneDrive\Desktop\dedel's\Labtask.1\Labtask.1\bin\Debug\Labtask._1.exe.config
+C:\Users\adelm\OneDrive\Desktop\dedel's\Labtask.1\Labtask.1\bin\Debug\Labtask._1.exe
+C:\Users\adelm\OneDrive\Desktop\dedel's\Labtask.1\Labtask.1\bin\Debug\Labtask._1.pdb
+C:\Users\adelm\OneDrive\Desktop\dedel's\Labtask.1\Labtask.1\bin\Debug\Labtask._1.xml
+C:\Users\adelm\OneDrive\Desktop\dedel's\Labtask.1\Labtask.1\obj\Debug\Labtask._1.exe
+C:\Users\adelm\OneDrive\Desktop\dedel's\Labtask.1\Labtask.1\obj\Debug\Labtask._1.xml
+C:\Users\adelm\OneDrive\Desktop\dedel's\Labtask.1\Labtask.1\obj\Debug\Labtask._1.pdb
+C:\Users\adelm\OneDrive\Desktop\dedel's\Labtask.1\Labtask.1\obj\Debug\Labtask._1.exe.config
